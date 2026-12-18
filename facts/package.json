@@ -1,0 +1,33 @@
+{
+  "name": "demo-polyrepo-pkg-facts",
+  "version": "0.0.0",
+  "description": "Facts for demo-polyrepo-pkg: one component per unit",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlos-space/demo-polyrepo-pkg.git",
+    "directory": "facts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "fact-kit build",
+    "check": "fact-kit check"
+  },
+  "devDependencies": {
+    "demo-polyrepo-sdk-facts": "workspace:*",
+    "demo-polyrepo-sdk-py-facts": "workspace:*",
+    "fact-kit": "^0.16.0",
+    "oxc-parser": "^0.155.0"
+  },
+  "exports": {
+    "./demo-polyrepo-sdk/index.json": "./dist/demo-polyrepo-sdk/index.json",
+    "./demo-polyrepo-sdk/schemas/*": "./dist/demo-polyrepo-sdk/schemas/*",
+    "./demo-polyrepo-sdk-py/index.json": "./dist/demo-polyrepo-sdk-py/index.json",
+    "./demo-polyrepo-sdk-py/schemas/*": "./dist/demo-polyrepo-sdk-py/schemas/*"
+  }
+}
