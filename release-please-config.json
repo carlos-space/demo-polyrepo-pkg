@@ -36,17 +36,20 @@
   "packages": {
     "packages/demo-polyrepo-sdk": {
       "component": "demo-polyrepo-sdk",
-      "release-type": "node"
-    },
-    "packages/demo-polyrepo-sdk-py": {
-      "component": "demo-polyrepo-sdk-py",
-      "release-type": "python"
+      "release-type": "node",
+      "versioning": "prerelease",
+      "prerelease-type": "beta.1",
+      "prerelease": true
     },
     "facts": {
       "component": "demo-polyrepo-pkg-facts",
       "release-type": "node",
       "changelog-path": "CHANGELOG.md",
-      "initial-version": "0.1.0"
+      "initial-version": "0.1.0",
+      "versioning": "prerelease",
+      "prerelease-type": "beta.1",
+      "prerelease": true
     }
-  }
+  },
+  "last-release-sha": "212b330a0703c9be54aa5a1f27faa39e1e957530"
 }
