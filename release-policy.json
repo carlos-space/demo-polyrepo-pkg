@@ -1,0 +1,31 @@
+{
+  "$schema": "./schemas/release-policy.schema.json",
+  "product": {
+    "name": "demo-polyrepo",
+    "primary": "carlos-space/demo-polyrepo"
+  },
+  "access": "public",
+  "scope": "@carlos-space",
+  "units": {
+    "demo-polyrepo-sdk": {
+      "kind": "sdk",
+      "stages": [
+        "beta",
+        "ga"
+      ]
+    },
+    "demo-polyrepo-sdk-py": {
+      "kind": "sdk",
+      "stages": [
+        "beta",
+        "ga"
+      ]
+    },
+    "demo-polyrepo-pkg-facts": {
+      "kind": "package",
+      "stages": [
+        "ga"
+      ]
+    }
+  }
+}

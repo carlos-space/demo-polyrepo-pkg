@@ -1,0 +1,9 @@
+[
+  {
+    "unit": "demo-polyrepo-sdk-py",
+    "dir": "packages/demo-polyrepo-sdk-py",
+    "lang": "python",
+    "build": "python -m pip install build && python -m build packages/demo-polyrepo-sdk-py",
+    "test": "python -m pip install -e \"packages/demo-polyrepo-sdk-py[test]\" && python -m pytest packages/demo-polyrepo-sdk-py"
+  }
+]

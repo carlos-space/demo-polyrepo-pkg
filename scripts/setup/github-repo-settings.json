@@ -1,0 +1,14 @@
+{
+  "squash": true,
+  "deleteBranchOnMerge": true,
+  "retentionDays": 7,
+  "autoMergeLabel": "auto-merge",
+  "autoMergeLabelColor": "bfdadc",
+  "autoMergeLabelDescription": "必要檢查通過後由 GitHub App 自動合併",
+  "labels": [
+    { "name": "type:bug", "color": "d73a4a", "description": "bug" },
+    { "name": "type:feature", "color": "a2eeef", "description": "新功能" },
+    { "name": "prod-bug", "color": "b60205", "description": "正式環境的問題" },
+    { "name": "hotfix-needed", "color": "e99695", "description": "需要走 hotfix 進發布分支" }
+  ]
+}

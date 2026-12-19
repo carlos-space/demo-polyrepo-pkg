@@ -1,0 +1,17 @@
+{
+  "name": "demo-polyrepo-sdk-py-facts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Facts about demo-polyrepo-sdk-py. Private workspace package, published through demo-polyrepo-pkg-facts.",
+  "type": "module",
+  "scripts": {
+    "build": "fact-kit build",
+    "check": "fact-kit check"
+  },
+  "devDependencies": {
+    "fact-kit": "^0.16.0"
+  },
+  "exports": {
+    "./demo-polyrepo-sdk-py/index.json": "./dist/demo-polyrepo-sdk-py/index.json"
+  }
+}

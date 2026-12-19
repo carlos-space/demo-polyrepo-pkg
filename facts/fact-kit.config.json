@@ -1,0 +1,6 @@
+{
+  "aggregate": {
+    "demo-polyrepo-sdk": "demo-polyrepo-sdk-facts",
+    "demo-polyrepo-sdk-py": "demo-polyrepo-sdk-py-facts"
+  }
+}
