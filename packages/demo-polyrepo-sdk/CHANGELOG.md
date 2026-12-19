@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0-beta.1](https://github.com/carlos-space/demo-polyrepo-pkg/compare/demo-polyrepo-sdk/v0.1.0...demo-polyrepo-sdk/v0.2.0-beta.1) (2026-12-19)
+
+
+### Added
+
+* **demo-polyrepo-sdk:** 為 v0.3.0 補一項變更 ([#13](https://github.com/carlos-space/demo-polyrepo-pkg/issues/13)) ([3535149](https://github.com/carlos-space/demo-polyrepo-pkg/commit/353514971465d19d0c7654888c9d2be2af5834f8))
+
 ## [0.1.0](https://github.com/carlos-space/demo-polyrepo-pkg/compare/demo-polyrepo-sdk/v0.1.0-beta.1...demo-polyrepo-sdk/v0.1.0) (2026-12-19)
 
 
