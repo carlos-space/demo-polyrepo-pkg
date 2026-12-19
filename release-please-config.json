@@ -40,7 +40,7 @@
       "initial-version": "0.1.0-beta.1",
       "versioning": "prerelease",
       "prerelease-type": "beta.1",
-      "prerelease": true
+      "prerelease": false
     },
     "packages/demo-polyrepo-sdk-py": {
       "component": "demo-polyrepo-sdk-py",
@@ -48,7 +48,7 @@
       "initial-version": "0.1.0-beta.1",
       "versioning": "prerelease",
       "prerelease-type": "beta.1",
-      "prerelease": true
+      "prerelease": false
     },
     "facts": {
       "component": "demo-polyrepo-pkg-facts",
@@ -57,7 +57,7 @@
       "initial-version": "0.1.0-beta.1",
       "versioning": "prerelease",
       "prerelease-type": "beta.1",
-      "prerelease": true
+      "prerelease": false
     }
   }
 }
