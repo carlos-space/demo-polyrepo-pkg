@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0](https://github.com/carlos-space/demo-polyrepo-pkg/compare/demo-polyrepo-sdk/v0.1.0-beta.1...demo-polyrepo-sdk/v0.1.0) (2026-12-19)
+
+
+### chore
+
+* **release/v0.1:** demo-polyrepo-sdk 0.1.0 ([9f33928](https://github.com/carlos-space/demo-polyrepo-pkg/commit/9f33928cba09675b62bdea33c2ceccde7b2b26d7))
+
 ## 0.1.0-beta.1 (2026-12-19)
 
 
